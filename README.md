@@ -104,6 +104,7 @@ Open an issue on this repository. Please include:
 - the last 60 lines of `%APPDATA%\Audio Mixer Pro\startup.log` — it records routing,
   device open failures and audio glitches with their cause.
 
-If audio is glitching and you suspect the machine rather than the mixer,
-`docs`-style notes on that live in the release thread for each version; the short
-version is in the release notes for 1.2.0.
+If audio is glitching and you suspect the machine rather than the mixer, read
+[AUDIO-GLITCHES.md](AUDIO-GLITCHES.md). It covers the one found on the development
+machine — a virtual camera driver producing 6 ms DPCs — and how to check your own
+system with LatencyMon.
