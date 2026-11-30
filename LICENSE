@@ -1,0 +1,96 @@
+Audio Mixer PRO - Proprietary Licence
+Copyright (c) 2026 JayGee. All rights reserved.
+
+This licence applies to Audio Mixer PRO and the components distributed with it:
+the application, its installer, the kernel virtual-cable driver, and the CLAP
+plug-ins built from this repository (Stereo Pilot, Leveler), from 29 November
+2026 onward.
+
+Versions published before that date, up to and including release v1.1.0, were
+published under the MIT License and remain available under it. Nothing in this
+document withdraws any right already granted for those versions. See LICENSING.md.
+
+By installing, copying or using the Software you agree to this licence. If you do
+not agree, do not install or use it.
+
+1. Grant
+
+   Subject to this licence, you are granted a non-exclusive, non-transferable,
+   revocable licence to install and run the Software on devices you own or
+   control, for personal or commercial purposes.
+
+   Content you produce with the Software - streams, recordings, videos, music,
+   podcasts - is yours. You may publish and monetise that content freely. This
+   licence claims no rights over your audio, your projects or your output, and
+   nothing in it requires you to credit the Software in that content.
+
+2. Restrictions
+
+   You may not:
+
+   a. copy, publish, upload, mirror or otherwise redistribute the Software, in
+      whole or in part, in source or binary form, except as expressly allowed in
+      section 3;
+   b. sell, rent, lease, sublicense or charge for the Software, or bundle it into
+      another product, installer or service without written permission;
+   c. remove, obscure or alter any copyright, licence or attribution notice in
+      the Software or its installer;
+   d. reverse engineer, decompile or disassemble the Software, except to the
+      extent that applicable law expressly permits despite this restriction;
+   e. use the Software's name, logo or the name "Audio Mixer PRO" to endorse or
+      promote anything, or in a way that suggests affiliation, without written
+      permission.
+
+3. Components under other licences
+
+   The Software includes third-party components that remain under their own
+   licences, including the MIT-licensed and MS-PL-licensed driver sources listed
+   in THIRD-PARTY-NOTICES.txt and in the driver's VENDORED.md. Those licences
+   continue to apply to those components, and their notices must travel with any
+   copy you are permitted to make. Where a third-party licence conflicts with
+   this document, that licence governs for that component.
+
+4. Ownership
+
+   The Software is licensed, not sold. JayGee retains all right, title and
+   interest in the Software, including all copyright, trade marks and any
+   patents, other than the third-party components in section 3.
+
+5. Feedback
+
+   If you send suggestions, bug reports or other feedback, you grant permission
+   to use it without restriction or obligation to you.
+
+6. Termination
+
+   This licence terminates automatically if you breach any of its terms. On
+   termination you must stop using the Software and delete all copies you hold.
+   Sections 2, 4, 7, 8 and 9 survive termination.
+
+7. No warranty
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. You use it at
+   your own risk. This includes the risk of audio dropouts, damaged recordings,
+   and the requirement to enable test signing or install a driver on your system.
+
+8. Limitation of liability
+
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE COPYRIGHT HOLDER IS NOT LIABLE FOR
+   ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR ANY
+   LOSS OF DATA, REVENUE, PROFITS OR GOODWILL, ARISING OUT OF OR RELATED TO THE
+   SOFTWARE OR THIS LICENCE, WHETHER IN CONTRACT, TORT OR OTHERWISE, EVEN IF
+   ADVISED OF THE POSSIBILITY. THE COPYRIGHT HOLDER'S TOTAL LIABILITY UNDER THIS
+   LICENCE WILL NOT EXCEED THE AMOUNT YOU PAID FOR THE SOFTWARE.
+
+9. General
+
+   This licence is the entire agreement between you and the copyright holder
+   concerning the Software. If any provision is held unenforceable, the rest
+   remains in effect. It is governed by the laws of the copyright holder's
+   country of residence, without regard to conflict-of-law rules. It may be
+   replaced or amended for future versions; the terms you accepted for a version
+   you already hold continue to govern that version.
+
+Contact: the address on the project page you obtained the Software from.

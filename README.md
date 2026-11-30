@@ -1,0 +1,109 @@
+# Audio Mixer PRO - releases
+
+Downloads are under [Releases](../../releases). This repository holds the
+published builds, the licence and the third-party notices. It does not contain
+source code.
+
+---
+
+## The virtual cable driver is test-signed. Read this first.
+
+Audio Mixer PRO's kernel virtual-cable driver is **test-signed**, not properly
+signed. Windows will not load it without switching test-signing mode on, which is
+a machine-wide developer setting:
+
+```powershell
+bcdedit /set testsigning on
+```
+
+then **restart**. Windows shows a "Test Mode" watermark in the bottom-right corner
+while it is on, and some anti-cheat systems and security software dislike it.
+
+To put it back afterwards:
+
+```powershell
+bcdedit /set testsigning off
+```
+
+and restart again. Uninstall the driver before doing that, or its devices will
+show as errors.
+
+**Setup does not install the driver.** It ships the driver in
+`Virtual Cable Driver\` and leaves it to you, precisely because of the above. The
+application itself installs and runs normally without it.
+
+If you do not want to enable test signing, you do not have to: the mixer still works
+with other virtual cables, but the built-in ones stay unavailable.
+
+This limitation is why 1.2.0 is labelled **beta**.
+
+## Requirements
+
+- Windows 10 or 11, 64-bit
+- Audio devices at 48 kHz, 16- or 24-bit, or 32-bit float (the mixer works in
+  48 kHz; other rates are converted or refused depending on the device)
+- Administrator rights to install
+- Optional: Inno Setup is *not* required to install, only to build
+
+## Installing
+
+1. Download `Audio Mixer PRO <version> Setup.exe` from Releases.
+2. Run it. It asks for elevation, installs to `Program Files\Audio Mixer PRO`, and
+   adds a Start Menu entry.
+3. Optional: tick **Register the ASIO Insert driver** if a DAW should process a
+   mixer strip over ASIO.
+4. Read `INSTALL.txt` in the install folder for the virtual cable driver, if you
+   want it.
+
+The portable `.zip` needs no install: unpack anywhere and run
+`audio_mixer_pro.exe`. It will not have the Start Menu entry, the ASIO helper, or
+the uninstaller.
+
+## Verifying a download
+
+Every release includes `SHA256SUMS.txt`:
+
+```powershell
+Get-FileHash "Audio Mixer PRO 1.2.0 Setup.exe" -Algorithm SHA256
+```
+
+Compare against the line for that file. The installers are **not** code-signed
+yet, so Windows SmartScreen will show "unrecognised app" — that is expected at
+this stage, not a sign that something is wrong. Check the hash.
+
+## Beta status
+
+1.2.0 is feature-complete and in daily use, but:
+
+- the kernel driver is test-signed (see above);
+- settings file layout and the control API may still change between betas;
+- bug reports are welcome, and the most useful ones include the last 60 lines of
+  `%APPDATA%\Audio Mixer Pro\startup.log`.
+
+No telemetry, no network access except the optional VBAN audio streams you
+configure yourself.
+
+## Licence
+
+The application, its installer, the virtual cable driver and the bundled CLAP
+plug-ins (Stereo Pilot, Leveler) are proprietary. Installing or using them means
+accepting [`LICENSE`](LICENSE). You may use them personally or commercially, and
+everything you produce with them — streams, recordings, videos — is yours.
+
+Versions up to and including v1.1.0 were published under the MIT License and remain
+available under it; see `LICENSING.md`. Third-party components keep their own
+licences: see `THIRD-PARTY-NOTICES.txt`.
+
+## Found a bug, or a number that looks wrong?
+
+Open an issue on this repository. Please include:
+
+- the version from the title bar, or `VERSION.txt` in the install folder;
+- Windows version;
+- what you were doing when it went wrong;
+- the last 60 lines of `%APPDATA%\Audio Mixer Pro\startup.log` — it records routing,
+  device open failures and audio glitches with their cause.
+
+If audio is glitching and you suspect the machine rather than the mixer,
+`docs`-style notes on that live in the release thread for each version; the short
+version is in the release notes for 1.2.0.

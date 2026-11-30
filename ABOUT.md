@@ -1,0 +1,92 @@
+<div align="center">
+
+# Audio Mixer PRO
+
+![channels4_profile_circle_1](https://i.ibb.co/1tcJSV96/Screenshot-2026-11-26-051603.png)
+
+Use at your own risc....
+
+** 4 Kernel Virtual Cables Only test signed at the moment so you have to enable test signing **
+
+Up to 16 Hardware/Virtual Inputs.
+
+Up to 32 Virtual Cables(1 and 2 reserved for B1 and B2).
+
+Separate VST 3´s for each channel.
+
+VBAN with Auto discover sources.
+
+All Input strips can act as a Hardware Input or a Virtual Input.
+
+Requires
+ 
+usbip-win2
+
+**Before installing make a restore point....**
+
+https://github.com/vadimgrn/usbip-win2/releases/download/v.0.9.8.1/USBip-0.9.8.1-x64.exe
+
+On the first run UAC will pop up... Just continue and the app starts(Dont worry you can check in the code that it isnt doing anything bad...) Now go to Cables and click install and it will install a small "app" that handles UAC.
+![channels4_profile_circle_1](https://i.ibb.co/jkSz8rz1/Virtual-Cables-srv-2.jpg)
+
+Recomended VST 3 Plugins to get started.
+
+UhbikWrapper
+https://github.com/dlarseninclusive/UhbikWrapper/releases
+https://github.com/jaygeesuckatgaming/UhbikWrapper (Will be updated soon)
+
+EQ - TDR Nova/7Q
+https://www.tokyodawn.net/tdr-nova/
+
+https://www.manda-audio.com/products.php
+
+Denoiser - Bertom Classic
+https://bertomaudio.com/denoiser-classic.html
+
+De esser - IA DeEsser
+https://immanentaudio.com/de-esser/
+
+Compressor - TDR Kotelnikov
+https://www.tokyodawn.net/tdr-kotelnikov/
+
+Limiter - LoudMax
+https://loudmax.blogspot.com/
+
+# Project Showcase
+**VST**
+
+![VST]()
+
+**Add Input Strip**
+
+![Add-Input-strip]()
+
+**Audio Ducking**
+
+![Ducking]()
+
+**VBAN With auto detect Incoming streams**
+
+![vban]()
+
+
+
+
+
+
+</div>
+
+---
+
+## Licence
+
+Audio Mixer PRO is **proprietary software**. You may install and use it, and
+anything you make with it - streams, recordings, videos - is yours to publish and
+monetise. You may not redistribute it, bundle it into another product, or
+re-upload it. Full terms: [LICENSE](LICENSE).
+
+- Versions up to and including **v1.1.0**, and every build shared before
+  29 November 2026, were published under the MIT License and remain under it.
+- Everything released from then on is proprietary. See [LICENSING.md](LICENSING.md)
+  for the boundary, and for the third-party components that keep their own
+  licences.
