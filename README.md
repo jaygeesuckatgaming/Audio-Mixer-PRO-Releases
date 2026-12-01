@@ -5,11 +5,11 @@
 ![Audio Mixer PRO](https://i.ibb.co/bgV6wJk8/Audio-Mixer-PRO-1.png)
 
 </div>
-Downloads are under [Releases](../../releases). This repository holds the
+
+Downloads are under [Releases](https://github.com/jaygeesuckatgaming/Audio-Mixer-PRO-Releases/releases)
+This repository holds the
 published builds, the licence and the third-party notices. It does not contain
 source code.
-
-https://github.com/jaygeesuckatgaming/Audio-Mixer-PRO-Releases/releases
 
 
 ## The virtual cable driver is test-signed. Read this first.
@@ -53,7 +53,7 @@ This limitation is why 1.2.0 is labelled **beta**.
 
 ## Installing
 
-1. Download `Audio Mixer PRO <version> Setup.exe` from Releases.
+1. Download `Audio Mixer PRO <version> Setup.exe` from [Releases](https://github.com/jaygeesuckatgaming/Audio-Mixer-PRO-Releases/releases).
 2. Run it. It asks for elevation, installs to `Program Files\Audio Mixer PRO`, and
    adds a Start Menu entry.
 3. Optional: tick **Register the ASIO Insert driver** if a DAW should process a
@@ -124,6 +124,4 @@ system with [LatencyMon](https://www.resplendence.com/latencymon).
 
 ______________________________________
 
-> Notes.nd on the development
-machine — a virtual camera driver producing 6 ms DPCs — and how to check your own
-system with LatencyMon.
+> Notes.
