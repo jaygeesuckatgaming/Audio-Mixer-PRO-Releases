@@ -46,8 +46,7 @@ This limitation is why 1.2.0 is labelled **beta**.
 ## Requirements
 
 - Windows 10 or 11, 64-bit
-- Audio devices at 48 kHz, 16- or 24-bit, or 32-bit float (the mixer works in
-  48 kHz; other rates are converted or refused depending on the device)
+-  One console sample rate, set in the scene: 48 kHz by default, which is the tested configuration. The mixer will also run at 44.1, 88.2, 96, 176.4 or 192 kHz if the devices support it, but buses running at a different rate from the console are converted with sample-and-hold today, which is not clean for high-rate or bright material. Stay at 48 kHz unless you have a specific reason not to
 - Administrator rights to install
 - Optional: Inno Setup is *not* required to install, only to build
 
