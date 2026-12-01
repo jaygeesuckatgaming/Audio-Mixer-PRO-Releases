@@ -1,10 +1,16 @@
+<div align="center">
+
 # Audio Mixer PRO - releases
 
+![Audio Mixer PRO](https://i.ibb.co/bgV6wJk8/Audio-Mixer-PRO-1.png)
+
+</div>
 Downloads are under [Releases](../../releases). This repository holds the
 published builds, the licence and the third-party notices. It does not contain
 source code.
 
----
+https://github.com/jaygeesuckatgaming/Audio-Mixer-PRO-Releases/releases
+
 
 ## The virtual cable driver is test-signed. Read this first.
 
@@ -79,6 +85,7 @@ this stage, not a sign that something is wrong. Check the hash.
 - settings file layout and the control API may still change between betas;
 - bug reports are welcome, and the most useful ones include the last 60 lines of
   `%APPDATA%\Audio Mixer Pro\startup.log`.
+- Streamdeck support is there but not fully working
 
 No telemetry, no network access except the optional VBAN audio streams you
 configure yourself.
@@ -87,12 +94,16 @@ configure yourself.
 
 The application, its installer, the virtual cable driver and the bundled CLAP
 plug-ins (Stereo Pilot, Leveler) are proprietary. Installing or using them means
-accepting [`LICENSE`](LICENSE). You may use them personally or commercially, and
+accepting [LICENSING.md](https://github.com/jaygeesuckatgaming/Audio-Mixer-PRO-Releases/blob/main/LICENSING.md) .
+You may use them personally or commercially, and
 everything you produce with them — streams, recordings, videos — is yours.
 
 Versions up to and including v1.1.0 were published under the MIT License and remain
-available under it; see `LICENSING.md`. Third-party components keep their own
-licences: see `THIRD-PARTY-NOTICES.txt`.
+available under it; see [LICENSING.md](https://github.com/jaygeesuckatgaming/Audio-Mixer-PRO-Releases/blob/main/LICENSING.md). Third-party components keep their own
+licences: see [THIRD-PARTY-NOTICES.txt](https://github.com/jaygeesuckatgaming/Audio-Mixer-PRO-Releases/blob/main/THIRD-PARTY-NOTICES.txt) .
+
+
+
 
 ## Found a bug, or a number that looks wrong?
 
@@ -105,6 +116,14 @@ Open an issue on this repository. Please include:
   device open failures and audio glitches with their cause.
 
 If audio is glitching and you suspect the machine rather than the mixer, read
-[AUDIO-GLITCHES.md](AUDIO-GLITCHES.md). It covers the one found on the development
+[AUDIO-GLITCHES.md](https://github.com/jaygeesuckatgaming/Audio-Mixer-PRO-Releases/blob/main/AUDIO-GLITCHES.md).. It covers the one found on the development
+machine — a virtual camera driver producing 6 ms DPCs — and how to check your own
+system with [LatencyMon](https://www.resplendence.com/latencymon).
+
+
+
+______________________________________
+
+> Notes.nd on the development
 machine — a virtual camera driver producing 6 ms DPCs — and how to check your own
 system with LatencyMon.
