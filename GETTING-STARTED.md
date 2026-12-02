@@ -87,9 +87,20 @@ and run by the console.
 mutes strip 4, waits two seconds, unmutes it. A step can also run the player,
 change a gain or a routing pill. The complete list is in `PATH-REFERENCE.md`.
 
+A gain step can **fade** instead of jump: set the operation to `fade`, the
+destination in the value column (`-20`) and the duration beside it (`150 ms`).
+The ramp is done by the audio engine, so it is smooth and keeps going after the
+macro ends.
+
 Macros can be shared: **Export all** writes a `.ampmacro` file. **Import**
 validates the pack and adds each macro **disabled**, showing its steps in plain
 words; enable one only after reading it. A pack never carries the enabled state.
+
+Coming from Voicemeeter? **Import Voicemeeter...** reads
+`Documents\Voicemeeter\MacroButtonConfig.xml`. Each two-state button becomes
+`Name (on)` and `Name (off)`, and the dialog asks which of your strips each
+Voicemeeter strip means. Commands with no equivalent are listed with the reason,
+not dropped.
 
 ## 6. Hotkeys
 
