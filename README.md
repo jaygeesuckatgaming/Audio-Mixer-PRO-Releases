@@ -17,6 +17,11 @@ This repository holds the
 published builds, the licence and the third-party notices. It does not contain
 source code.
 
+**New here? Start with [GETTING-STARTED.md](GETTING-STARTED.md).** It covers
+install, the console, the virtual cables, the Stream Deck actions, macros and
+hotkeys in about ten minutes. [PATH-REFERENCE.md](PATH-REFERENCE.md) has every
+path, operator and value those features accept.
+
 
 ## The virtual cable driver is test-signed. Read this first.
 
