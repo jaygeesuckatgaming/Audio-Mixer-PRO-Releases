@@ -27,18 +27,30 @@ cables instead (they need no driver; see step 3).
   input.
 - A **bus** is a mix destination. Pick its output device (speakers, headphones,
   another cable). A strip is routed to a bus by its row of **routing pills**.
-- **A1/A2/A3** and **B1/B2/B3** are just buses with names: A buses are usually
-  what you listen on, B buses are feeds for other programs or cables.
+- **OUT1…OUT6** are just buses with names: the first three default to physical
+  outputs, OUT4/OUT5 to the USB cables, and OUT6 is free. Any bus can take any
+  device.
 - The **player** at the bottom is the built-in music player. It feeds the strip
   you choose.
 
 A first setup:
 
-1. Microphone into strip 1, route it to **A1**, set A1 to your speakers.
+1. Microphone into strip 1, route it to **OUT1**, set OUT1 to your speakers.
 2. Chrome into a cable (Speakers (Cable 01)), and the mixer's strip 4 to
-   Microphone (Cable 01), routed to A1.
-3. Set the Windows default output to A1's device, or to the cable if another
+   Microphone (Cable 01), routed to OUT1.
+3. Set the Windows default output to OUT1's device, or to the cable if another
    program should receive the mix.
+
+### Output names on the routing pills
+
+The bus cards show **OUT1…OUT6** by default, and each strip's routing pills use
+those same positions, so every strip's buttons line up. Renaming a bus changes
+only its card title; the pills stay positional.
+
+To show the actual bus names on the pills instead, open **Menu -> System
+Settings** and tick **Routing buttons use output names**. Long names are
+shortened with an ellipsis so they still fit three across. The choice is saved
+with the scene and survives a restart.
 
 ## 3. Virtual cables
 
