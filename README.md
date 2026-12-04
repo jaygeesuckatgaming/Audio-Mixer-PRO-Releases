@@ -5,7 +5,7 @@
 ![Audio Mixer PRO](https://i.ibb.co/bgV6wJk8/Audio-Mixer-PRO-1.png)
 
 <p align="center">
-    <img src="https://i.ibb.co/vxrY7G7k/latency-square-1080.png" alt="Description" width="400">
+    <img src="https://i.ibb.co/vxrY7G7k/latency-square-1080.png[/img][/url]" alt="Description" width="400">
 </p>
 
 [Latency Probe](https://github.com/jaygeesuckatgaming/latency-probe/releases)
