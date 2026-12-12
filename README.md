@@ -2,12 +2,11 @@
 
 # Audio Mixer PRO - releases
 
-![Audio Mixer PRO](https://i.ibb.co/bgV6wJk8/Audio-Mixer-PRO-1.png)
+![Audio Mixer PRO](https://i.ibb.co/0jLn4txd/Audio-Mixer-PRO-1.png)
 
 <p align="center">
-    <img src="https://i.ibb.co/vxrY7G7k/latency-square-1080.png[/img][/url]" alt="Description" width="400">
+    <img src="https://i.ibb.co/fdR83GMS/latency-square-1080-0-3-0.png[/img][/url]" alt="Description" width="400">
 </p>
-
 [Latency Probe](https://github.com/jaygeesuckatgaming/latency-probe/releases)
 
 </div>
