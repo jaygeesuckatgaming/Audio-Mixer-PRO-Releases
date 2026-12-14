@@ -483,3 +483,21 @@ License: Zlib OR Apache-2.0 OR MIT
   objc2-quartz-core 0.3.2
 
 
+
+-------------------------------------------------------------------------------
+HRTF impulse responses - MIT Media Lab KEMAR (compact set)
+-------------------------------------------------------------------------------
+  assets/hrir71.bin
+
+  "HRTF Measurements of a KEMAR Dummy-Head Microphone"
+  Bill Gardner and Keith Martin, MIT Media Lab, 1994.
+  Compact 128-tap set, measured at 44.1 kHz and resampled to 48 kHz.
+
+  Copyright 1994 by the MIT Media Laboratory. Provided free with no
+  restrictions on use, provided the authors are cited when the data is used
+  in any research or commercial application.
+
+  Reference:
+  W. G. Gardner and K. D. Martin, "HRTF measurements of a KEMAR",
+  J. Acoust. Soc. Am. 97 (6), pp. 3907-3908, 1995.
+  Source: https://sound.media.mit.edu/resources/KEMAR.html

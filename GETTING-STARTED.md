@@ -52,6 +52,15 @@ Settings** and tick **Routing buttons use output names**. Long names are
 shortened with an ellipsis so they still fit three across. The choice is saved
 with the scene and survives a restart.
 
+### Arranging the strips
+
+Banks hold five strips each. If an input you use often sits on a later bank,
+open **Menu -> Strip Order...** and drag its card into Bank 1. The order is saved
+with the scene and restored on restart, and a drop switches the console to the
+bank you dropped into. Only the layout changes: MIDI, Stream Deck, macros and
+the control API keep addressing the original strip numbers, so existing keys and
+scenes do not need rebuilding. **Reset to input order** puts them back.
+
 ## 3. Virtual cables
 
 The mixer can create cables two ways:

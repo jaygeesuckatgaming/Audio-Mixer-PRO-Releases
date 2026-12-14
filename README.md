@@ -51,7 +51,7 @@ application itself installs and runs normally without it.
 If you do not want to enable test signing, you do not have to: the mixer still works
 with other virtual cables, but the built-in ones stay unavailable.
 
-This limitation is why 1.2.0 is labelled **beta**.
+This limitation is why the 1.2.x releases are labelled **beta**.
 
 ## Requirements
 
@@ -62,7 +62,7 @@ This limitation is why 1.2.0 is labelled **beta**.
 
 ## Installing
 
-1. Download `Audio Mixer PRO <version> Setup.exe` from [Releases](https://github.com/jaygeesuckatgaming/Audio-Mixer-PRO-Releases/releases).
+1. Download `Audio-Mixer-PRO-<version>-Setup.exe` from [Releases](https://github.com/jaygeesuckatgaming/Audio-Mixer-PRO-Releases/releases).
 2. Run it. It asks for elevation, installs to `Program Files\Audio Mixer PRO`, and
    adds a Start Menu entry.
 3. Optional: tick **Register the ASIO Insert driver** if a DAW should process a
@@ -79,7 +79,7 @@ the uninstaller.
 Every release includes `SHA256SUMS.txt`:
 
 ```powershell
-Get-FileHash "Audio Mixer PRO 1.2.0 Setup.exe" -Algorithm SHA256
+Get-FileHash "Audio-Mixer-PRO-1.2.4-Setup.exe" -Algorithm SHA256
 ```
 
 Compare against the line for that file. The installers are **not** code-signed
@@ -88,7 +88,7 @@ this stage, not a sign that something is wrong. Check the hash.
 
 ## Beta status
 
-1.2.0 is feature-complete and in daily use, but:
+1.2.x is feature-complete and in daily use, but:
 
 - the kernel driver is test-signed (see above);
 - settings file layout and the control API may still change between betas;
