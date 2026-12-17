@@ -79,7 +79,7 @@ the uninstaller.
 Every release includes `SHA256SUMS.txt`:
 
 ```powershell
-Get-FileHash "Audio-Mixer-PRO-1.2.4-Setup.exe" -Algorithm SHA256
+Get-FileHash "Audio-Mixer-PRO-1.2.5-Setup.exe" -Algorithm SHA256
 ```
 
 Compare against the line for that file. The installers are **not** code-signed
