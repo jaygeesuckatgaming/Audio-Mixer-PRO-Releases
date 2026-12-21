@@ -37,8 +37,14 @@ These are **not** relicensed by `LICENSE` and their notices must stay in place,
 including in anything you distribute:
 
 - Microsoft Windows Driver Samples - MS-PL - `Virtual-Cable/driver/vendor/Windows-driver-samples-LICENSE.txt`
-- DestinyObs/Virtual-Audio-Cable (MikeTheTech) - MIT - shipped in the driver folder as `VENDORED.md`, licence beside it
+- DestinyObs/Virtual-Audio-Cable (MikeTheTech) - MIT - `Virtual-Cable/driver/vendor/virtual-audio-cable/LICENSE`
 - The Rust crates listed in `THIRD-PARTY-NOTICES.txt`, each under its own licence
+- Optional **StyleTTS2.rs** AI Voice helper (downloaded on demand through VOICE > AI
+  VOICE, not bundled and not linked): GPL-3.0-or-later, source and releases at
+  https://github.com/jaygeesuckatgaming/StyleTTS2.rs. It is a separate
+  child process; Audio Mixer PRO itself stays proprietary. The optional Whisper
+  base.en and StyleTTS2 LibriTTS model weights are downloaded separately from
+  Hugging Face under their own terms.
 
 Because the driver builds on MIT and MS-PL sources, its binaries may be
 distributed closed, but the two licence files above and `VENDORED.md` must ship
