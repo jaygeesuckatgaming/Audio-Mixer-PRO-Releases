@@ -157,6 +157,7 @@ a sequence, run a macro.
 
 ## Going further
 
+- `AI-ADDONS.md` - optional, separately installed AI add-ons: StyleTTS2.rs, NeuTTS native runtime/models and obs-mcp OBS control.
 - `PATH-REFERENCE.md` - every path, operator and value; what each client may use.
 - `AUDIO-GLITCHES.md` - reading the log when the audio is not clean.
 - `ABOUT.md` - what the project is, and what it is not.

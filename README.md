@@ -69,6 +69,11 @@ This limitation is why the 1.2.x releases are labelled **beta**.
    mixer strip over ASIO.
 4. Read `INSTALL.txt` in the install folder for the virtual cable driver, if you
    want it.
+5. Optional AI features (AI Assistant, AI VOICE CHANGER, OBS control) use
+   **separate add-ons** that are not bundled with the mixer: **StyleTTS2.rs +
+   Whisper**, **NeuTTS Mini 1 native runtime + models**, and **obs-mcp +
+   Node.js** for OBS control. See [`AI-ADDONS.md`](AI-ADDONS.md) for exact
+   download, installation, verification and troubleshooting steps.
 
 The portable `.zip` needs no install: unpack anywhere and run
 `audio_mixer_pro.exe`. It will not have the Start Menu entry, the ASIO helper, or
@@ -79,7 +84,7 @@ the uninstaller.
 Every release includes `SHA256SUMS.txt`:
 
 ```powershell
-Get-FileHash "Audio-Mixer-PRO-1.2.9-Setup.exe" -Algorithm SHA256
+Get-FileHash "Audio-Mixer-PRO-1.3.0-Setup.exe" -Algorithm SHA256
 ```
 
 Compare against the line for that file. The installers are **not** code-signed
@@ -88,7 +93,7 @@ this stage, not a sign that something is wrong. Check the hash.
 
 ## Beta status
 
-1.2.x is feature-complete and in daily use, but:
+1.3.x is feature-complete and in daily use, but:
 
 - the kernel driver is test-signed (see above);
 - settings file layout and the control API may still change between betas;
