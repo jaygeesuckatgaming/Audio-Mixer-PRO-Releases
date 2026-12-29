@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # Audio Mixer PRO - releases
 
@@ -84,11 +84,11 @@ the uninstaller.
 Every release includes `SHA256SUMS.txt`:
 
 ```powershell
-Get-FileHash "Audio-Mixer-PRO-1.3.0-Setup.exe" -Algorithm SHA256
+Get-FileHash "Audio-Mixer-PRO-1.3.1-Setup.exe" -Algorithm SHA256
 ```
 
 Compare against the line for that file. The installers are **not** code-signed
-yet, so Windows SmartScreen will show "unrecognised app" — that is expected at
+yet, so Windows SmartScreen will show "unrecognised app" â€” that is expected at
 this stage, not a sign that something is wrong. Check the hash.
 
 ## Beta status
@@ -110,7 +110,7 @@ The application, its installer, the virtual cable driver and the bundled CLAP
 plug-ins (Stereo Pilot, Leveler) are proprietary. Installing or using them means
 accepting [LICENSING.md](https://github.com/jaygeesuckatgaming/Audio-Mixer-PRO-Releases/blob/main/LICENSING.md) .
 You may use them personally or commercially, and
-everything you produce with them — streams, recordings, videos — is yours.
+everything you produce with them â€” streams, recordings, videos â€” is yours.
 
 Versions up to and including v1.1.0 were published under the MIT License and remain
 available under it; see [LICENSING.md](https://github.com/jaygeesuckatgaming/Audio-Mixer-PRO-Releases/blob/main/LICENSING.md). Third-party components keep their own
@@ -126,12 +126,12 @@ Open an issue on this repository. Please include:
 - the version from the title bar, or `VERSION.txt` in the install folder;
 - Windows version;
 - what you were doing when it went wrong;
-- the last 60 lines of `%APPDATA%\Audio Mixer Pro\startup.log` — it records routing,
+- the last 60 lines of `%APPDATA%\Audio Mixer Pro\startup.log` â€” it records routing,
   device open failures and audio glitches with their cause.
 
 If audio is glitching and you suspect the machine rather than the mixer, read
 [AUDIO-GLITCHES.md](https://github.com/jaygeesuckatgaming/Audio-Mixer-PRO-Releases/blob/main/AUDIO-GLITCHES.md).. It covers the one found on the development
-machine — a virtual camera driver producing 6 ms DPCs — and how to check your own
+machine â€” a virtual camera driver producing 6 ms DPCs â€” and how to check your own
 system with [LatencyMon](https://www.resplendence.com/latencymon).
 
 

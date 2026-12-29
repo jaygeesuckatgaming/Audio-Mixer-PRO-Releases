@@ -41,7 +41,9 @@ for microphone input and the **Transcribe** button.
 **Easiest:** in Audio Mixer PRO open **AI VOICE CHANGER** and click
 **Install StyleTTS2.rs**. It downloads the latest `styletts2-rs.exe` from the
 [StyleTTS2.rs releases](https://github.com/jaygeesuckatgaming/StyleTTS2.rs/releases)
-into:
+and verifies its SHA-256 digest against the GitHub release metadata before
+keeping it (the download is discarded on a mismatch or when no digest is
+published). The file is saved to:
 
 ```text
 %LOCALAPPDATA%\Audio Mixer PRO\styletts2\styletts2-rs.exe
@@ -223,9 +225,11 @@ In OBS: **Tools → WebSocket Server Settings**
 6. Click **Reconnect OBS MCP**.
 7. Wait until the header/status shows **connected — 125 tools**.
 
-The first connection runs `npx -y obs-mcp@latest`, which downloads `obs-mcp`
-into the npm cache (internet needed once). Later starts are faster. The
-assistant only receives the OBS tools when **Allow mixer control** is also on.
+The first connection runs `npx -y obs-mcp@1.1.0` (a pinned release; saved
+settings using `obs-mcp@latest` are automatically pinned to the same version),
+which downloads `obs-mcp` into the npm cache (internet needed once). Later
+starts are faster. The assistant only receives the OBS tools when **Allow mixer
+control** is also on.
 
 Optional offline/local install: run `npm install -g obs-mcp` on the machine,
 or clone the repo and `npm install && npm run build`; then open **obs-mcp
