@@ -39,6 +39,11 @@ including in anything you distribute:
 - Microsoft Windows Driver Samples - MS-PL - `Virtual-Cable/driver/vendor/Windows-driver-samples-LICENSE.txt`
 - DestinyObs/Virtual-Audio-Cable (MikeTheTech) - MIT - `Virtual-Cable/driver/vendor/virtual-audio-cable/LICENSE`
 - The Rust crates listed in `THIRD-PARTY-NOTICES.txt`, each under its own licence
+- Optional **VB-CABLE** package by VB-Audio (www.vb-cable.com), shipped
+  unmodified and separately in the installer; the user opts in and its official
+  setup runs silently (-i -h): donationware, all participations are welcome;
+  see https://vb-audio.com/Services/licensing.htm and its `readme.txt`. Not
+  linked into Audio Mixer PRO and not relicensed by `LICENSE`.
 - Optional **StyleTTS2.rs** AI Voice helper (downloaded on demand through VOICE > AI
   VOICE, not bundled and not linked): GPL-3.0-or-later, source and releases at
   https://github.com/jaygeesuckatgaming/StyleTTS2.rs. It is a separate

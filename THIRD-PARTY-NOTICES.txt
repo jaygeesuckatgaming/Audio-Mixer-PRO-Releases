@@ -7,6 +7,24 @@ MIT License and stay under it.
 The build links the Rust crates below. Each is listed under the licence its
 package declares; full texts are shipped with each crate on crates.io.
 
+Optional VB-CABLE signed virtual-audio driver package (by VB-Audio)
+--------------------------------------------------------------------
+The Audio Mixer PRO installer can include, unmodified ("AS IS") and as a
+separate optional folder, the official VB-CABLE package for users who prefer a
+signed kernel-mode virtual audio cable. The user opts in; when selected, the
+official VBCABLE_Setup_x64.exe is run with VB-Audio's silent switch (-i -h).
+It is not linked into Audio Mixer PRO.
+
+  Origin of VB-CABLE: www.vb-cable.com
+  VB-CABLE is a donationware, all participations are welcome.
+  Copyright (c) Vincent Burel / VB-Audio Software. All rights reserved.
+  Licensing: https://vb-audio.com/Services/licensing.htm
+  Package: VBCABLE_Driver_Pack46.zip (Nov 2026)
+  SHA-256: BC44E8974191A5A2427D6C979E2DAB08DBB09925F3F435DFA2F0BA3E45B6EB90
+
+The package's own readme.txt contains its licence agreement and installation
+instructions. VB-CABLE A+B and VB-CABLE C+D are not included.
+
 Optional AI Voice helper (not linked into Audio Mixer PRO)
 ---------------------------------------------------------
 The VOICE > AI VOICE panel can optionally download and run a separate program,
