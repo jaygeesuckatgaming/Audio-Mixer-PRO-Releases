@@ -37,6 +37,18 @@ Whisper speech recognizer (MIT). Models are downloaded separately from Hugging
 Face (Whisper base.en, MIT; StyleTTS2 LibriTTS, StyleTTS 2 model terms).
 If you do not install it, Audio Mixer PRO runs without it.
 
+Vendored TinyASR library and optional TinyASR models
+----------------------------------------------------
+The TinyASR -> NeuTTS live pipeline links a vendored copy of tinyasr under
+third_party/tinyasr (upstream commit c2e03f26442ab2e4b9e14c3919a85eede2f86d84,
+https://github.com/dkaraush/tinyasr), licensed under the Apache License 2.0.
+The licence text ships in third_party/tinyasr/LICENSE. The optional TinyASR
+model files (en/es/it/pt .tzf) and Silero VAD ONNX model are not bundled; the
+VOICE > AI VOICE panel can download them on request from the same upstream
+project into %LOCALAPPDATA%\Audio Mixer PRO\tinyasr. TinyASR models are
+Apache-2.0; Silero VAD is MIT. If not installed, the TinyASR pipeline is
+unavailable and Whisper + StyleTTS2 continues to work.
+
 Trademarks
 ----------
 WWASIO™ is a trademark of JayGee.

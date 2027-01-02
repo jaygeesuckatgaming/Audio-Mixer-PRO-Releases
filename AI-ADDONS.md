@@ -1,13 +1,15 @@
 # Optional AI add-ons — separate installation guide
 
-Audio Mixer PRO itself is the only thing the mixer installer installs. The AI
-features use **three independent add-ons** that are installed and updated
-separately:
+Audio Mixer PRO itself (which **includes the TinyASR transcription engine**
+for the live voice changer) is the only thing the mixer installer installs.
+The AI features otherwise use **three independent add-ons** that are installed
+and updated separately (plus separately downloaded TinyASR model files via
+the in-app button):
 
 | Add-on | Licence | Needed for |
 |---|---|---|
-| **StyleTTS2.rs** helper (`styletts2-rs.exe` 0.2.3+) | GPL-3.0 | StyleTTS2 voices, microphone/Whisper input, live AI VOICE CHANGER, auto-filling clone transcripts |
-| **NeuTTS Mini 1** (native runtime + GGUF models) | NeuTTS Open License 1.1 | NeuTTS voices in AI Assistant and AI VOICE CHANGER |
+| **StyleTTS2.rs** helper (`styletts2-rs.exe` 0.2.3+) | GPL-3.0 | StyleTTS2 voices, Whisper microphone input (AI Assistant mic, Gem mic routing), the **Whisper + StyleTTS2** live AI VOICE CHANGER pipeline, auto-filling clone transcripts |
+| **NeuTTS Mini 1** (native runtime + GGUF models) | NeuTTS Open License 1.1 | NeuTTS voices in AI Assistant and AI VOICE CHANGER, and speech output of the **TinyASR + NeuTTS Mini 1** live pipeline |
 | **obs-mcp** + Node.js | GPL-2.0 (obs-mcp), MIT (Node.js) | Letting the AI Assistant control OBS Studio |
 
 You only install the pieces you use. The mixer works without any of them.
@@ -21,7 +23,8 @@ You only install the pieces you use. The mixer works without any of them.
 | NeuTTS **cloning** with your own typed transcript | NeuTTS runtime + model files (encoder GGUF only for WAV references) |
 | Clone transcript **Transcribe** button | StyleTTS2.rs 0.2.3+ + Whisper model |
 | AI Assistant **Talk / Hands-free mic** | StyleTTS2.rs 0.2.3+ + Whisper model |
-| AI VOICE CHANGER live mic mode (StyleTTS2 or NeuTTS engine) | StyleTTS2.rs 0.2.3+ + Whisper model; plus NeuTTS runtime/models if using the NeuTTS engine |
+| AI VOICE CHANGER live mic mode (**Whisper + StyleTTS2** pipeline) | StyleTTS2.rs 0.2.3+ + Whisper model |
+| AI VOICE CHANGER live mic mode (**TinyASR + NeuTTS Mini 1** pipeline) | Bundled TinyASR engine + TinyASR models (in-app **Install TinyASR Models** button); NeuTTS runtime/models from section 2. **No StyleTTS2.rs or Whisper needed.** |
 | OBS control from the assistant | Node.js + obs-mcp + OBS WebSocket enabled |
 | OBS **webcam sync delay readout** | Native NeuTTS + live AI VOICE CHANGER (no extra component) |
 
@@ -186,6 +189,39 @@ needed or recommended when the native runtime is installed. The native engine
 is CPU-only on Windows; keep the model folder and runtime separate from the
 mixer installer.
 
+### TinyASR models (for the TinyASR + NeuTTS live voice changer)
+
+The **TinyASR + NeuTTS Mini 1** pipeline uses **TinyASR built into the mixer**
+(vendored Apache-2.0 Rust code — nothing extra to compile or install) for live
+microphone transcription, and NeuTTS (section 2 above) to speak the results.
+It does **not** need StyleTTS2.rs, Whisper, or Python (when the native NeuTTS
+runtime is installed).
+
+1. Install the **NeuTTS native runtime** and **NeuTTS model folder** as described
+   in **2a** and **2b** above, and set **NeuTTS model dir** on the AI VOICE tab.
+2. Open a strip's **VOICE** button → **AI VOICE** tab and set the engine dropdown
+   to **TinyASR + NeuTTS Mini 1**.
+3. Click **Install TinyASR Models**. The mixer downloads about **34 MB**
+   (`en-es-it-pt.tzf` TinyASR model + `silero_vad.onnx` Silero VAD) from the
+   upstream TinyASR repository at a pinned commit into:
+
+   ```text
+   %LOCALAPPDATA%\Audio Mixer PRO\tinyasr\
+   ```
+
+   Downloads are **SHA-256 verified** before use. No Hugging Face token or login
+   is needed for TinyASR models.
+4. Adjust if desired:
+   - **TinyASR model folder**: defaults to the folder above if left empty.
+   - **Language**: `en` (default), `es`, `it` or `pt` (matching the bundled
+     multilingual model).
+   - **Threads**: CPU worker threads for the TinyASR listener.
+
+While running, switching the engine dropdown to **Whisper + StyleTTS2** or
+**TinyASR + NeuTTS Mini 1** stops the old pipeline and starts the new one
+automatically. Only finalized end-of-turn transcripts are spoken (partial
+transcripts are not).
+
 ---
 
 ## 3. OBS control (`obs-mcp`)
@@ -275,15 +311,19 @@ Your OBS password is stored only in your local
 | NeuTTS native runtime | `%LOCALAPPDATA%\Audio Mixer PRO\neutts\` (or `neutts\` beside exe) |
 | NeuTTS cloned voice cache | `%LOCALAPPDATA%\Audio Mixer PRO\neutts\cloned_voices\` |
 | NeuTTS GGUF models | Any folder you choose (set **NeuTTS model dir**) |
+| TinyASR models + Silero VAD | `%LOCALAPPDATA%\Audio Mixer PRO\tinyasr\` (or custom TinyASR model folder) |
 | AI Assistant/OBS settings | `%APPDATA%\Audio Mixer Pro\ai_assistant.json` |
 | AI VOICE CHANGER settings | `%APPDATA%\Audio Mixer Pro\ai_voice.json` |
 
 ## Licensing / redistribution
 
-These add-ons are **not bundled** with Audio Mixer PRO and keep their own
-licences: StyleTTS2.rs is GPL-3.0, obs-mcp is GPL-2.0, Node.js is MIT, and
-NeuTTS Mini 1 and its voices/models are under the NeuTTS Open License 1.1.
-Install them separately and keep their licence/notice files with them.
+Except for the **TinyASR transcription engine** (which **is bundled** inside
+Audio Mixer PRO under Apache-2.0; its copyright and licence text are in
+`THIRD-PARTY-NOTICES.txt`), these add-ons are **not bundled** with Audio Mixer
+PRO and keep their own licences: StyleTTS2.rs is GPL-3.0, obs-mcp is GPL-2.0,
+Node.js is MIT, and NeuTTS Mini 1 and its voices/models are under the NeuTTS
+Open License 1.1. Install them separately and keep their licence/notice files
+with them.
 
 See also: [NeuTTS native setup details](neutts-native.md) and
 [MCP / AI Assistant reference](mcp.md).

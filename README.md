@@ -71,9 +71,12 @@ This limitation is why the 1.2.x releases are labelled **beta**.
 5. On another Windows PC, run **Audio Mixer PRO Sender** from Start Menu or copy
    `audio_mixer_sender.exe`; it sends that PC's system audio over VBAN without a
    driver or virtual cable. See `SENDER.txt`.
-6. Optional AI features use **separate add-ons** that are not bundled with the
-   mixer: **StyleTTS2.rs + Whisper**, **NeuTTS Mini 1 native runtime + models**
-   and **obs-mcp + Node.js** for OBS control. See [`AI-ADDONS.md`](AI-ADDONS.md)
+6. Optional AI features mostly use **separate add-ons** that are not bundled with
+   the mixer: **StyleTTS2.rs + Whisper**, **NeuTTS Mini 1 native runtime + models**
+   and **obs-mcp + Node.js** for OBS control. For the AI Voice Changer's live
+   **TinyASR + NeuTTS** pipeline, TinyASR itself is bundled in the mixer and its
+   models install with one button inside the AI VOICE tab (NeuTTS runtime/models
+   are still installed separately). See [`AI-ADDONS.md`](AI-ADDONS.md)
    for per-component installation, verification and troubleshooting.
 
 The portable `.zip` needs no install: unpack anywhere and run
@@ -86,7 +89,7 @@ uninstaller.
 Every release includes `SHA256SUMS.txt`:
 
 ```powershell
-Get-FileHash "Audio-Mixer-PRO-1.3.2-Setup.exe" -Algorithm SHA256
+Get-FileHash "Audio-Mixer-PRO-1.3.3-Setup.exe" -Algorithm SHA256
 ```
 
 Compare against the line for that file. The installers are **not** code-signed
